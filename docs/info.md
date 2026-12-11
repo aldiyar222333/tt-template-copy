@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+by clicking on the button and turning the pin 6IN on or off, the and gate decides the output
 
 ## How to test
 
